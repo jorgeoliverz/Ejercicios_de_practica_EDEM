@@ -1,0 +1,8 @@
+project_id   = "TU_PROYECTO_GCP"
+llm_provider = "gemini"   # o "openai"
+
+# Quién puede llamar al endpoint RAG
+rag_invokers = ["user:TU_CORREO@dominio.com"]
+
+# Solo si llm_provider = "openai" (mejor: export TF_VAR_openai_api_key=sk-...)
+# openai_api_key = "sk-..."

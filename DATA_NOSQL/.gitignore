@@ -1,0 +1,14 @@
+# Secretos y datos locales: nunca subir
+.env
+.env.*
+*.tfvars
+!*.tfvars.example
+*.tfstate
+*.tfstate.*
+.terraform/
+.build/
+*credentials*.json
+*.pem
+*.key
+.cache_consultas.json
+__pycache__/
