@@ -1,0 +1,7 @@
+
+.dev/
+.env
+northwind_analytics/**/target/
+northwind_analytics/**/dbt_packages/
+northwind_analytics/**/logs/
+material_docente/
